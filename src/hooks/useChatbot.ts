@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { PROMPT_PLACEHOLDER } from "../assets/prompt";
+import systemPromptMd from "../assets/portfolio_assistant_prompt.md?raw";
 
 interface Message {
   text: string;
@@ -10,7 +10,7 @@ interface Message {
 
 const useChatbot = () => {
   const [messages, setMessages] = useState<Message[]>([]);
-  const systemPrompt = PROMPT_PLACEHOLDER;
+  const systemPrompt = systemPromptMd;
 
   const sendMessage = async (message: string) => {
     const newMessages: Message[] = [...messages, { text: message, sender: "user", timestamp: new Date() }];
