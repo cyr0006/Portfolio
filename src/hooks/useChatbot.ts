@@ -8,8 +8,13 @@ interface Message {
   timestamp?: Date;
 }
 
+const GREETING: Message = {
+  text: "Hey! I'm Aryan's AI assistant. Ask me anything about his experience, projects, skills or education — I'm happy to help.",
+  sender: "assistant",
+};
+
 const useChatbot = () => {
-  const [messages, setMessages] = useState<Message[]>([]);
+  const [messages, setMessages] = useState<Message[]>([GREETING]);
   const systemPrompt = systemPromptMd;
 
   const sendMessage = async (message: string) => {
