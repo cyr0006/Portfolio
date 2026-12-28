@@ -115,7 +115,8 @@
 
 /* Logo styling */
 .about-row .monash_logo,
-.about-row .cardinia_logo {
+.about-row .cardinia_logo,
+.about-row .suncorp_logo {
   max-width: clamp(150px, 25vw, 300px);
   height: auto;
   object-fit: contain;
@@ -126,6 +127,12 @@
 .about-row .cardinia_logo {
   border-radius: 20px;
   aspect-ratio: 1;
+}
+
+.about-row .suncorp_logo {
+  background: #fff;
+  border-radius: 12px;
+  padding: clamp(10px, 1.5vw, 20px);
 }
 
 .nested-list {
