@@ -2,6 +2,7 @@ import "./Stream.css";
 import { motion } from "framer-motion";
 import monash_logo from "../../assets/monash_logo.png";
 import cardinia_logo from "../../assets/cardinia_logo.png";
+import suncorp_logo from "../../assets/Suncorp_logo.png";
 import SkillsGraph from "../SkillsGraph/SkillsGraph";
 
 const Stream = () => {
@@ -32,9 +33,48 @@ const Stream = () => {
       <div className="about-container">
         <section className="about-row">
           <div className="stream-line-r" />
-          <img src={cardinia_logo} className="cardinia_logo" />
+          <img src={suncorp_logo} className="suncorp_logo" />
           <div className="content-blocks-r">
             <h2>Experience</h2>
+            <motion.div
+              className="block"
+              initial={{ opacity: 0, x: 50 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.6 }}
+            >
+              <h3>Tech Intern - Suncorp Group (Nov 2026 - Present)</h3>
+              <ul className="nested-list">
+                <li>Developing on and for Windows and Linux environments.</li>
+                <li>
+                  Working with several AI coding agents (Claude, Copilot)
+                  while keeping human-in-the-loop a priority.
+                </li>
+                <li>
+                  Use of AI for cost, time and labour-saving automations,
+                  enabled through intelligent agent orchestration and AI
+                  practices such as RAG and MCPs.
+                </li>
+                <li>
+                  Delivered infrastructure changes through the full
+                  enterprise workflow: Terraform PRs, Atlantis and Jenkins.
+                </li>
+                <li>
+                  Part of a team building a rightsizing automation system
+                  that turns cost-rightsizing recommendations into Terraform,
+                  then deploys and health-checks the changes, with projected
+                  savings of $1,000,000 per year. Owned the CI/CD agent and
+                  rollback mechanism of this system.
+                </li>
+              </ul>
+            </motion.div>
+          </div>
+        </section>
+      </div>
+      <div className="about-container">
+        <section className="about-row">
+          <div className="stream-line-r" />
+          <img src={cardinia_logo} className="cardinia_logo" />
+          <div className="content-blocks-r">
             <motion.div
               className="block"
               initial={{ opacity: 0, x: 50 }}
@@ -135,12 +175,14 @@ const Stream = () => {
               <ul className="nested-list">
                 <li>
                   Git/version control, Docker (dev/staging/prod/CI
-                  workflows), CI/CD pipelines
+                  workflows), CI/CD pipelines (Jenkins, Atlantis)
                 </li>
                 <li>
                   Linux (Debian/Pi OS), VMware, self-hosted Raspberry Pi home
                   lab
                 </li>
+                <li>Terraform (infrastructure as code), AWS (EC2, RDS)</li>
+                <li>Cloud FinOps</li>
               </ul>
             </motion.div>
 
@@ -167,7 +209,7 @@ const Stream = () => {
             >
               <h4 className="subheading">Other Skills</h4>
               <ul className="nested-list">
-                <li>Power BI, CAD (SolidWorks, Fusion360)</li>
+                <li>Power BI, CAD (SolidWorks, Fusion360, Maya)</li>
                 <li>
                   Enterprise CRM and accounting systems (production
                   environment experience)
